@@ -1,0 +1,8 @@
+# Preserve native Altium files byte for byte.
+* -text
+*.PcbDoc binary
+*.SchDoc binary
+*.IntLib binary
+*.PcbLib binary
+*.SchLib binary
+*.png binary

@@ -1,0 +1,40 @@
+# Local development and credentials
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.tmp
+*.bak
+*~
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Altium recovery files, logs, generated previews and reports
+History/
+__Previews/
+Project Logs*/
+Project Outputs*/
+Project Outputs for */
+Generated/
+__History/
+*.PrjPcb.~*
+*.SchDoc.~*
+*.PcbDoc.~*
+*.SchDocPreview
+*.PcbDocPreview
+*.LOG
+*.log
+*.LCK
+*.lck
+*.PrjPcbVariants.tmp
+*.$$$
+*.DsnWrk
+*.PrjPcbLocal
+*.PrjPcb.~(*
